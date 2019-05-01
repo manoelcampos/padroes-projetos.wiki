@@ -1,0 +1,3 @@
+= Links
+
+- https://dzone.com/articles/design-patterns-for-beginners-with-java-examples[Design Patterns for Beginners with Java Examples]
