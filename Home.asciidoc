@@ -4,3 +4,4 @@
 - https://dzone.com/articles/design-patterns-for-beginners-with-java-examples[Design Patterns for Beginners with Java Examples]
 - https://filippobuletto.github.io/solid-java
 - https://www.javaspecialists.eu/archive/Issue267.html
+- https://twitter.com/auroraeosrose/status/4324772603
