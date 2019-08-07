@@ -5,4 +5,4 @@
 - https://filippobuletto.github.io/solid-java[SOLID Principles in Java]
 - https://www.javaspecialists.eu/archive/Issue267.html[Performance Impact of Design Patterns]
 - https://twitter.com/auroraeosrose/status/4324772603
-- https://youtu.be/e4MT_OguDKg[Design Patterns in the Light of Lambda Expressions by Venkat Subramaniam]
+- https://youtu.be/e4MT_OguDKg[Design Patterns in the Light of Lambda Expressions by Venkat Subramaniam] (usando programação funcional no Java 8)
