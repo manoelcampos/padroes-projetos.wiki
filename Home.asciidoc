@@ -1,7 +1,7 @@
 = Links
 
 - https://www.devmedia.com.br/introducao-design-pattern/18838[Introdução aos Design Patterns (DevMedia)]
-- https://java-design-patterns.com[Um catálogo de padrões de projetos implementados em Java] (em inglês)
+- https://java-design-patterns.com[Java Design Patterns: Um catálogo de padrões de projetos implementados em Java] (em inglês)
 - https://refactoring.guru[Refactoring Guru: Refactoring, design patterns, SOLID principles] - Um catálogo descontraído de Design Patterns.
 - https://dzone.com/refcardz/design-patterns[Design Patterns Reference Card: guia de referência para diversos Design Patterns (DZone)]. Um PDF resumido ser baixado no botão Download no link acima.
 - https://en.wikipedia.org/wiki/Software_design_pattern#Classification_and_list[Software Design Pattern - Classification and list]
