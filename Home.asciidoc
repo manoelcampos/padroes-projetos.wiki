@@ -10,3 +10,4 @@
 - https://www.javaspecialists.eu/archive/Issue267.html[Performance Impact of Design Patterns]
 - https://twitter.com/auroraeosrose/status/4324772603["I think every PHP developer should write a framework - not necessarily to use but to LEARN from, it's amazing how many don't know basics", Elizabeth M Smith.]
 - https://youtu.be/e4MT_OguDKg[Design Patterns in the Light of Lambda Expressions by Venkat Subramaniam] (usando programação funcional no Java 8+)
+- http://wiki.c2.com/?AreDesignPatternsMissingLanguageFeatures
