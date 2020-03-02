@@ -8,6 +8,6 @@
 - https://dzone.com/articles/design-patterns-for-beginners-with-java-examples[Design Patterns for Beginners with Java Examples]
 - https://filippobuletto.github.io/solid-java[SOLID Principles in Java]
 - https://www.javaspecialists.eu/archive/Issue267.html[Performance Impact of Design Patterns]
-- https://youtu.be/e4MT_OguDKg[Design Patterns in the Light of Lambda Expressions by Venkat Subramaniam] (usando programação funcional no Java 8+)
+- https://youtu.be/e4MT_OguDKg[Padrões de Projetos à Luz das Expressões Lambda (por Venkat Subramaniam)] (usando programação funcional no Java 8+)
 - http://wiki.c2.com/?AreDesignPatternsMissingLanguageFeatures[Are Design Patterns Missing Language Features?]
 - https://youtu.be/llGgO74uXMI[Princípios fundamentais de Engenharia de Software (inglês)]
