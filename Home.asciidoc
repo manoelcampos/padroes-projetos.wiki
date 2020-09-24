@@ -7,7 +7,7 @@
 - https://en.wikipedia.org/wiki/Software_design_pattern#Classification_and_list[Software Design Pattern - Classification and list]
 - https://dzone.com/articles/design-patterns-for-beginners-with-java-examples[Design Patterns for Beginners with Java Examples]
 
-- https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898[SOLID principles in pictures]: uma forma bastante intuitiva e lúdica de ver os princípios SOLID.
+- https://medium.com/@brunobandev/os-princ%C3%ADpios-s-o-l-i-d-em-imagens-1b5233479c21[Os princípios S.O.L.I.D em imagens]: uma forma bastante intuitiva e lúdica de ver os princípios SOLID. (versão original em inglês https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898[aqui])
 - https://filippobuletto.github.io/solid-java[SOLID Principles in Java]
 - https://www.javaspecialists.eu/archive/Issue267.html[Performance Impact of Design Patterns]
 - https://youtu.be/e4MT_OguDKg[Padrões de Projetos à Luz das Expressões Lambda por Venkat Subramaniam (inglês)] (usando programação funcional no Java 8+)
