@@ -1,7 +1,7 @@
 - https://www.devmedia.com.br/introducao-design-pattern/18838[Introdução aos Design Patterns (DevMedia)]
 - https://medium.com/@brunobandev/os-princ%C3%ADpios-s-o-l-i-d-em-imagens-1b5233479c21[Os princípios S.O.L.I.D em imagens]: uma forma bastante intuitiva e lúdica de ver os princípios SOLID. (versão original em inglês https://medium.com/backticks-tildes/the-s-o-l-i-d-principles-in-pictures-b34ce2f1e898[aqui])
-- https://java-design-patterns.com[Java Design Patterns: Um catálogo de padrões de projetos implementados em Java] (em inglês)
 - https://refactoring.guru/pt-br/[Refactoring Guru: Refactoring, design patterns, princípios SOLID] - Um catálogo descontraído de Design Patterns.
+- https://java-design-patterns.com[Java Design Patterns: Um catálogo de padrões de projetos implementados em Java] (em inglês)
 - https://dzone.com/refcardz/design-patterns[Design Patterns Reference Card: guia de referência para diversos Design Patterns (DZone)]. Um PDF resumido pode ser baixado no botão Download no link acima.
 - https://en.wikipedia.org/wiki/Software_design_pattern#Classification_and_list[Software Design Pattern - Classification and list]
 - https://dzone.com/articles/design-patterns-for-beginners-with-java-examples[Design Patterns for Beginners with Java Examples]
