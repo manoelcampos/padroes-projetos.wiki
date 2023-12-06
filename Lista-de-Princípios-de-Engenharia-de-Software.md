@@ -1,0 +1,7 @@
+- SOLID: SRP, OCP, LSP, ISP, DIP
+- DRY: Don't Repeat Yourself
+- KISS: Keep It Simple Stupid
+- PoLA: Principle of Least Astonishment
+- "Programar pra uma interface não uma implementação"
+- Separation of Concerns (SoC): Separação de Preocupações
+- GRASP: General Responsibility Assignment Software Patterns
