@@ -1,7 +1,8 @@
-- SOLID: SRP, OCP, LSP, ISP, DIP
-- DRY: Don't Repeat Yourself
-- KISS: Keep It Simple Stupid
-- Principle of Least Astonishment (PoLA): Princípio do menor espanto/surpresa
+- [SOLID](https://en.wikipedia.org/wiki/SOLID): SRP, OCP, LSP, ISP, DIP: 
+- [DRY: Don't Repeat Yourself](https://en.wikipedia.org/wiki/KISS_principle): Não se Repita
+- [KISS: Keep It Simple Stupid](https://en.wikipedia.org/wiki/KISS_principle)
+- [Principle of Least Astonishment (PoLA)](https://en.wikipedia.org/wiki/Principle_of_least_astonishment): Princípio do menor espanto/surpresa
 - "Programar pra uma interface não uma implementação"
-- Separation of Concerns (SoC): Separação de Preocupações
-- GRASP: General Responsibility Assignment Software Patterns
+- [Separation of Concerns (SoC)](https://en.wikipedia.org/wiki/Separation_of_concerns): Separação de Preocupações
+- [GRASP: General Responsibility Assignment Software Patterns](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)): Padrões de Atribuição de Responsabilidades Gerais de Software
+- [YAGNI: You aren't gonna need it](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it): Você não vai precisar disso
