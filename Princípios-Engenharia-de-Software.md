@@ -7,3 +7,5 @@
 - [GRASP: General Responsibility Assignment Software Patterns](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)): Padrões de Atribuição de Responsabilidades Gerais de Software
 - [YAGNI: You aren't gonna need it](https://en.wikipedia.org/wiki/You_aren%27t_gonna_need_it): Você não vai precisar disso
 - [Convention over Configuration (CoC)](https://en.wikipedia.org/wiki/Convention_over_configuration): Convenção no lugar de configuração
+- [Coesão](https://en.wikipedia.org/wiki/Cohesion_(computer_science)): busca-se alta coesão
+- [Acoplamento](https://en.wikipedia.org/wiki/Coupling_(computer_programming)): busca-se baixo acoplamento
