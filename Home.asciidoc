@@ -12,4 +12,4 @@
 - http://wiki.c2.com/?AreDesignPatternsMissingLanguageFeatures[Are Design Patterns Missing Language Features?] - por Ward Cunningham
 - https://youtu.be/llGgO74uXMI[Princípios fundamentais de Engenharia de Software (inglês)] por Venkat Subramaniam
 - https://nipafx.dev/java-visitor-pattern-pointless/[Visitor Pattern Considered Pointless - Use Pattern Switches in Java 17]
-- [Object calisthenics](https://medium.com/@rafaelcruz_48213/desenvolva-um-código-melhor-com-object-calisthenics-d5364767a9ba)
+-https://medium.com/@rafaelcruz_48213/desenvolva-um-código-melhor-com-object-calisthenics-d5364767a9ba [Object calisthenics]
