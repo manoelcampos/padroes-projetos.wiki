@@ -13,3 +13,4 @@
 - https://youtu.be/llGgO74uXMI[Princípios fundamentais de Engenharia de Software (inglês)] por Venkat Subramaniam
 - https://nipafx.dev/java-visitor-pattern-pointless/[Visitor Pattern Considered Pointless - Use Pattern Switches in Java 17]
 - https://williamdurand.fr/2013/06/03/object-calisthenics/[Object calisthenics]
+- https://github.com/DovAmir/awesome-design-patterns[A curated list of software and architecture related design patterns.]
